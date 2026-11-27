@@ -1,0 +1,14 @@
+{
+  "name": "armazem-07-controle-de-estoque",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Sistema leve de controle de estoque para pequenas operações.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
